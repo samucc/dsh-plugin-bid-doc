@@ -1,0 +1,3 @@
+- insert:
+    - id: bid-doc-system
+      name: 'dsh-plugin-bid-doc'

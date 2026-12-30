@@ -1,0 +1,11 @@
+{
+  "database": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "root",
+    "password": "请填写本机 MySQL 口令",
+    "name": "bid_doc"
+  },
+  "maxUploadBytes": 524288000,
+  "enginePort": 8791
+}

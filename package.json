@@ -1,0 +1,55 @@
+{
+  "name": "dsh-plugin-bid-doc",
+  "version": "2.5.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "description": "服务类投标技术文件工作台：从采购资料、可追溯底册到分章生成、人工采纳、检查、签认与 DOCX 交付；由 DeepSeek Harness 宿主提供模型，本地 Python/MySQL 内核保存项目数据。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "engine",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/self-test.mjs && node test/host-test.mjs",
+    "test:ui": "node test/ui-test.mjs",
+    "selftest": "node test/self-test.mjs",
+    "ssr": "node test/self-test.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samucc/dsh-plugin-bid-doc.git"
+  },
+  "homepage": "https://github.com/samucc/dsh-plugin-bid-doc#readme",
+  "bugs": {
+    "url": "https://github.com/samucc/dsh-plugin-bid-doc/issues"
+  },
+  "author": "samucc"
+}

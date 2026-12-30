@@ -1,0 +1,12 @@
+node_modules/
+engine/config.local.json
+engine/data/
+.verify/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tgz
+.DS_Store
+Thumbs.db
+
